@@ -12,7 +12,7 @@ int main()
 	}
 	catch(const bad_alloc&)
 	{
-		cerr<<"Error: not enough memory to run On Track."<<endl;
+		cerr<<"Error: not enough memory to run On Track application."<<endl;
 		return 1;
 	}
 	catch(const exception& error)
